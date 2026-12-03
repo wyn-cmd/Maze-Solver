@@ -64,5 +64,6 @@ print("\nMaze after solving:")
 solve_maze(maze)
 
 def format_timestamp(ts: float) -> str:
-    """Formats epoch timestamp into ISO8601 string."""
-    raise NotImplementedError("format_timestamp not implemented")
+    # Formats epoch timestamp into ISO8601 string.
+    dt = datetime.fromtimestamp(ts, tz=timezone.utc)
+    return dt.isoformat()
