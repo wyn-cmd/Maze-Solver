@@ -14,6 +14,9 @@ def solve_maze(maze):
         if start_row is not None:
             break
 
+    if start_row is None:
+        raise ValueError("Maze has no start point")
+
     def dfs(r, c):
         maze[r][c] = '*'
         directions = [(-1, 0), (1, 0), (0, -1), (0, 1)]
@@ -63,6 +66,6 @@ for row in maze:
 print("\nMaze after solving:")
 solve_maze(maze)
 
+# Formats epoch timestamp into ISO8601 string.
 def format_timestamp(ts: float) -> str:
-    """Formats epoch timestamp into ISO8601 string."""
     raise NotImplementedError("format_timestamp not implemented")
